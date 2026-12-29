@@ -23,3 +23,10 @@ class Tests(unittest.TestCase):
             path = Path(tmp) / "input.txt"
             path.write_text('', encoding="utf8")
             self.assertEqual(len(list(check(path))), 1)
+
+    def test_multiline_field(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "input.txt"
+            path.write_text('name,note\nKai,"first\nsecond"', encoding="utf8")
+            findings = list(check(path))
+            self.assertEqual(len(findings), 0)
