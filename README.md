@@ -4,6 +4,8 @@
 
 Catch spreadsheet export errors before importing CSV data. Runs locally with Python 3.10+ and the standard library. No installation or network connection is needed after download.
 
+![rowcheck sample runs showing flagged and passing input](preview.svg)
+
 ## Quick start
 
 [Download the source](https://github.com/aymenyene/rowcheck/archive/refs/heads/main.zip), extract it and open a terminal in the project folder. On Windows you can use `py` instead of `python`.
